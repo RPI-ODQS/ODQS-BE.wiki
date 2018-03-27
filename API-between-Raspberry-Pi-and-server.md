@@ -104,4 +104,4 @@ temperature x: xxx
 ...
 ```
 
-the function of this api is to change all the display name in the list sended to Raspberry Pi
+the function of this api is to change all the display names in the list sended to Raspberry Pi
